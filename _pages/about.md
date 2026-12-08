@@ -2,22 +2,22 @@
 permalink: /
 title: ""
 excerpt: ""
+description: "Zekang Yang is a PhD candidate at Tsinghua University. His research spans computer vision, LLM agents, and automated machine learning."
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-<span class='anchor' id='about-me'></span>
-{% include_relative includes/intro.md %}
+<div id="about-me"></div>
 
-<!-- {% include_relative includes/news.md %} -->
+{% include_relative includes/intro.md %}
 
 {% include_relative includes/pub.md %}
 
 {% include_relative includes/edu.md %}
 
-{% include_relative includes/talks.md %}
+{% include_relative includes/internships.md %}
 
 {% include_relative includes/honers.md %}
 

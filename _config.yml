@@ -7,7 +7,10 @@
 
 # Site Settings
 title                    : "Zekang Yang"
-description              : "Focusing on computer vision and LLMs."
+description              : "PhD candidate at Tsinghua University."
+url                      : "https://yang-ze-kang.github.io"
+baseurl                  : ""
+lang                     : en
 repository               : "yang-ze-kang/yang-ze-kang.github.io"
 google_scholar_stats_use_cdn : true
 

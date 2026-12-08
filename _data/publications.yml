@@ -1,0 +1,106 @@
+- id: ai-neuroscience
+  topic: "🧠 AI & Neuroscience"
+  papers:
+    - id: coral
+      title: "CORAL: A Benchmark for Structure-aware and Brain-wide Neuron Reconstruction in Light Microscopy"
+      venue: NeurIPS 2026
+      authors: [Zekang Yang, Jiamin Li, Zhenghua Li, Jiaqi Fan, Zengcai Guo, Xiaolin Hu]
+      url: https://arxiv.org/abs/2608.30768
+      code: https://github.com/yang-ze-kang/CORAL
+      figure: coral.webp
+      figure_width: 960
+      figure_height: 566
+      figure_alt: "CORAL’s block-level and brain-wide reconstruction tasks, tracing framework, and structure-aware metrics."
+      summary: "Benchmarks neuron reconstruction from light microscopy at local and whole-brain scales, with a topology-aware metric and an iterative tracing framework."
+
+    - id: brainem
+      title: "BrainEM: A Large-Scale and Diverse Benchmark for EM Neuron Segmentation in Connectomics"
+      venue: NeurIPS 2026
+      authors: [Zhenghua Li, Lanyue Zhang, Zekang Yang, Kai Li, Yuwei Peng, Song-Hai Shi, Xiaolin Hu]
+      url: https://neurips.cc/virtual/2026/poster/139121
+      code: https://github.com/kwinderic/BrainEM
+      figure: brainem.webp
+      figure_width: 740
+      figure_height: 404
+      figure_alt: "BrainEM MC93 electron microscopy crop alongside color-coded neuron instance labels."
+      figure_credit: "Li et al., [MC93](https://huggingface.co/datasets/kwinderic/BrainEM/tree/main/MC93) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · adapted"
+      summary: "Benchmarks 3D neuron segmentation across 16 electron microscopy datasets, testing performance under matched imaging conditions and generalization to held-out sources."
+
+- id: language-models
+  topic: "🤖 Large Language Model"
+  papers:
+    - id: nader
+      title: "NADER: Neural Architecture Design via Multi-Agent Collaboration"
+      venue: CVPR 2025
+      authors: [Zekang Yang, Wang Zeng, Sheng Jin, Chen Qian, Ping Luo, Wentao Liu]
+      url: https://arxiv.org/pdf/2412.19206
+      project: ./NADER/
+      code: https://github.com/yang-ze-kang/NADER
+      figure: nader.webp
+      figure_width: 960
+      figure_height: 480
+      figure_alt: "NADER workflow connecting the reader, proposer, modifier, and reflector agents."
+      summary: "Uses specialized language-model agents to iteratively redesign neural architectures, drawing on feedback and past experiments to guide each revision."
+
+    - id: autommlab
+      title: "AutoMMLab: Automatically Generating Deployable Models from Language Instructions for Computer Vision Tasks"
+      venue: AAAI 2025
+      authors: [Zekang Yang, Wang Zeng, Sheng Jin, Chen Qian, Ping Luo, Wentao Liu]
+      url: https://arxiv.org/pdf/2402.15351v2
+      code: https://github.com/yang-ze-kang/AutoMMLab
+      figure: autommlab.webp
+      figure_width: 924
+      figure_height: 676
+      figure_alt: "AutoMMLab turns a natural-language request into a deployable vehicle detection model."
+      summary: "Turns natural-language requests into deployable computer vision models by automating data and model selection, training, hyperparameter tuning, and deployment."
+
+- id: medical-image-analysis
+  topic: "🩻 Medical Image Analysis"
+  papers:
+    - id: pa-mil
+      title: "PA-MIL: Phenotype-Aware Multiple Instance Learning Guided by Language Prompting and Genotype-to-Phenotype Relationships"
+      authors: [Zekang Yang, Hong Liu, Xiangdong Wang]
+      url: https://arxiv.org/abs/2602.02558
+      code: https://github.com/yang-ze-kang/PA-MIL
+      figure: pa-mil.webp
+      figure_width: 740
+      figure_height: 266
+      figure_alt: "PA-MIL training workflow with whole-slide image features guided by RNA sequencing."
+      summary: "Uses language prompts and genotype-to-phenotype guidance to identify visible phenotypes in pathology slides and use them as evidence for cancer subtyping."
+
+    - id: scmil
+      title: "SCMIL: Sparse Context-Aware Multiple Instance Learning for Predicting Cancer Survival Probability Distribution in Whole Slide Images"
+      venue: MICCAI 2024
+      authors: [Zekang Yang, Hong Liu, Xiangdong Wang]
+      url: https://link.springer.com/chapter/10.1007/978-3-031-72083-3_42
+      code: https://github.com/yang-ze-kang/SCMIL
+      figure: scmil.webp
+      figure_width: 960
+      figure_height: 416
+      figure_alt: "SCMIL pipeline from whole-slide pathology patches to a patient survival curve."
+      summary: "Uses sparse attention to model local relationships among pathology slide patches and predict patient-specific cancer survival distributions."
+
+    - id: moc
+      title: "A Multimodal Adaptive Cooperative Learning Framework for Cancer Survival Risk Prediction"
+      venue: MM 2024 workshop
+      authors: [Zekang Yang, Hong Liu, Xiangdong Wang]
+      url: https://dl.acm.org/doi/abs/10.1145/3688868.3689195
+      code: https://github.com/yang-ze-kang/MOC
+      figure: moc.webp
+      figure_width: 740
+      figure_height: 304
+      figure_alt: "Multimodal survival risk predictor combining pathology and genomics with object-level contrastive learning."
+      figure_credit: "[Figure 1, resized](https://arxiv.org/html/2409.02145v1#S3.F1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      summary: "Trains a cancer survival risk predictor on pathology images and genomic data using cross-modal contrastive learning over pairs of patients with known relative risk."
+
+    - id: spinal-tumor-subtyping
+      title: "Self-supervised Learning Based on a Pre-trained Method for the Subtype Classification of Spinal Tumors"
+      venue: MICCAI 2022 workshop
+      authors: [Menglei Jiao, Hong Liu, Zekang Yang, et al.]
+      url: https://link.springer.com/chapter/10.1007/978-3-031-17266-3_6
+      figure: spinal-tumor-subtyping.webp
+      figure_width: 740
+      figure_height: 340
+      figure_alt: "Concept diagram of Res-MAE pretraining on unlabeled spine images followed by tumor subtype classification."
+      figure_credit: "Concept diagram"
+      summary: "Pretrains a masked autoencoder on unlabeled spinal images, then transfers the encoder to a multimodal model for tumor subtype classification."

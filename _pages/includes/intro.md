@@ -1,3 +1,3 @@
-I am currently a PhD candidate at Department of Computer Science and Technology, Tsinghua University.
+I am a PhD candidate in the Department of Computer Science and Technology at Tsinghua University.
 
-My research interest includes computer vision, LLM Agents, medical image analysis, and AutoML.
+My research spans computer vision, LLM agents, and automated machine learning, with applications in neuroscience and medical image analysis.
